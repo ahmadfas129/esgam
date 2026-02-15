@@ -1,0 +1,5 @@
+{
+  "nav": {"home": "홈", "strategies": "투자 전략", "research": "ESG 연구", "pricing": "가격", "login": "로그인"},
+  "hero": {"title": "기관 ESG 자산 관리", "cta": "시작하기"},
+  "footer": {"copyright": "© 2025 ESGAM. 모든 권리 보유."}
+}

@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "Início",
+    "strategies": "Estratégias de Investimento",
+    "research": "Pesquisa ESG",
+    "insights": "Insights",
+    "pricing": "Preços",
+    "login": "Entrar",
+    "signup": "Cadastrar"
+  },
+  "hero": {
+    "title": "Gestão Institucional de Ativos ESG",
+    "subtitle": "Liderando o futuro do investimento sustentável",
+    "cta": "Começar"
+  },
+  "footer": {
+    "copyright": "© 2025 ESGAM. Todos os direitos reservados."
+  }
+}

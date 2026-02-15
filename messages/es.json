@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "strategies": "Estrategias de Inversión",
+    "research": "Investigación ESG",
+    "insights": "Perspectivas",
+    "pricing": "Precios",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "admin": "Administración",
+    "dashboard": "Panel",
+    "logout": "Cerrar Sesión"
+  },
+  "hero": {
+    "title": "Gestión Institucional de Activos ESG",
+    "subtitle": "Liderando el futuro de la inversión sostenible con estrategias ESG basadas en datos",
+    "cta": "Comenzar"
+  },
+  "strategies": {
+    "title": "Estrategias de Inversión",
+    "subtitle": "Enfoques de inversión integrales centrados en ESG",
+    "sustainable": {
+      "title": "Renta Variable Sostenible",
+      "description": "Inversiones de capital a largo plazo en empresas líderes en transformación ESG"
+    },
+    "green": {
+      "title": "Bonos Verdes",
+      "description": "Soluciones de renta fija que financian proyectos climáticos y ambientales"
+    },
+    "impact": {
+      "title": "Inversión de Impacto",
+      "description": "Inversiones dirigidas que generan un impacto social y ambiental medible"
+    }
+  },
+  "research": {
+    "title": "Investigación y Análisis ESG",
+    "subtitle": "Información basada en datos para decisiones de inversión sostenible"
+  },
+  "insights": {
+    "title": "Perspectivas del Mercado",
+    "subtitle": "Análisis experto sobre tendencias y oportunidades ESG"
+  },
+  "pricing": {
+    "title": "Elige Tu Plan",
+    "subtitle": "Precios flexibles para inversores individuales e institucionales",
+    "monthly": "por mes",
+    "individual": {
+      "name": "Inversor Individual",
+      "price": "49",
+      "features": [
+        "Análisis de Cartera ESG",
+        "Informes Mensuales del Mercado",
+        "Acceso Básico a Investigación",
+        "Soporte por Email"
+      ]
+    },
+    "professional": {
+      "name": "Asesor Profesional",
+      "price": "149",
+      "features": [
+        "Panel de Análisis Avanzado",
+        "Actualizaciones Semanales de Investigación",
+        "Herramientas de Informes para Clientes",
+        "Soporte Prioritario",
+        "Acceso API"
+      ]
+    },
+    "institutional": {
+      "name": "Acceso Institucional",
+      "price": "499",
+      "features": [
+        "Acceso Completo a la Plataforma",
+        "Investigación Personalizada",
+        "Gerente de Cuenta Dedicado",
+        "Soluciones de Marca Blanca",
+        "Soporte Premium 24/7"
+      ]
+    },
+    "select": "Seleccionar Plan"
+  },
+  "login": {
+    "title": "Bienvenido de Nuevo",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "submit": "Iniciar Sesión",
+    "noAccount": "¿No tienes una cuenta?",
+    "signup": "Regístrate"
+  },
+  "signup": {
+    "title": "Crear Cuenta",
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "submit": "Crear Cuenta",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "login": "Iniciar sesión"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "welcome": "Bienvenido de nuevo",
+    "subscription": "Estado de Suscripción",
+    "profile": "Información del Perfil",
+    "reports": "Informes de Inversión",
+    "analytics": "Análisis ESG"
+  },
+  "admin": {
+    "title": "Panel de Administración",
+    "users": "Gestión de Usuarios",
+    "subscriptions": "Suscripciones",
+    "revenue": "Resumen de Ingresos",
+    "reports": "Gestión de Informes"
+  },
+  "footer": {
+    "company": "Empresa",
+    "about": "Sobre Nosotros",
+    "careers": "Carreras",
+    "contact": "Contacto",
+    "products": "Productos",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "copyright": "© 2025 ESGAM. Todos los derechos reservados."
+  }
+}

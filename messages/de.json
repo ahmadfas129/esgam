@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "strategies": "Anlagestrategien",
+    "research": "ESG-Forschung",
+    "insights": "Einblicke",
+    "pricing": "Preise",
+    "login": "Anmelden",
+    "signup": "Registrieren",
+    "admin": "Verwaltung",
+    "dashboard": "Dashboard",
+    "logout": "Abmelden"
+  },
+  "hero": {
+    "title": "Institutionelles ESG-Vermögensmanagement",
+    "subtitle": "Die Zukunft nachhaltiger Investitionen mit datengesteuerten ESG-Strategien führen",
+    "cta": "Loslegen"
+  },
+  "pricing": {
+    "title": "Wählen Sie Ihren Plan",
+    "subtitle": "Flexible Preisgestaltung für Einzel- und institutionelle Investoren",
+    "monthly": "pro Monat",
+    "select": "Plan Auswählen"
+  },
+  "footer": {
+    "copyright": "© 2025 ESGAM. Alle Rechte vorbehalten."
+  }
+}

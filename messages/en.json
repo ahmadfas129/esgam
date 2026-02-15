@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "strategies": "Investment Strategies",
+    "research": "ESG Research",
+    "insights": "Insights",
+    "pricing": "Pricing",
+    "login": "Login",
+    "signup": "Sign Up",
+    "admin": "Admin",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Institutional ESG Asset Management",
+    "subtitle": "Leading the future of sustainable investing with data-driven ESG strategies",
+    "cta": "Get Started"
+  },
+  "strategies": {
+    "title": "Investment Strategies",
+    "subtitle": "Comprehensive ESG-focused investment approaches",
+    "sustainable": {
+      "title": "Sustainable Equity",
+      "description": "Long-term equity investments in companies leading ESG transformation"
+    },
+    "green": {
+      "title": "Green Bonds",
+      "description": "Fixed income solutions financing climate and environmental projects"
+    },
+    "impact": {
+      "title": "Impact Investing",
+      "description": "Targeted investments generating measurable social and environmental impact"
+    }
+  },
+  "research": {
+    "title": "ESG Research & Analytics",
+    "subtitle": "Data-driven insights for sustainable investment decisions"
+  },
+  "insights": {
+    "title": "Market Insights",
+    "subtitle": "Expert analysis on ESG trends and opportunities"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Flexible pricing for individual and institutional investors",
+    "monthly": "per month",
+    "individual": {
+      "name": "Individual Investor",
+      "price": "49",
+      "features": [
+        "ESG Portfolio Analytics",
+        "Monthly Market Reports",
+        "Basic Research Access",
+        "Email Support"
+      ]
+    },
+    "professional": {
+      "name": "Professional Advisor",
+      "price": "149",
+      "features": [
+        "Advanced Analytics Dashboard",
+        "Weekly Research Updates",
+        "Client Reporting Tools",
+        "Priority Support",
+        "API Access"
+      ]
+    },
+    "institutional": {
+      "name": "Institutional Access",
+      "price": "499",
+      "features": [
+        "Full Platform Access",
+        "Custom Research",
+        "Dedicated Account Manager",
+        "White-label Solutions",
+        "24/7 Premium Support"
+      ]
+    },
+    "select": "Select Plan"
+  },
+  "login": {
+    "title": "Welcome Back",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign In",
+    "noAccount": "Don't have an account?",
+    "signup": "Sign up"
+  },
+  "signup": {
+    "title": "Create Account",
+    "name": "Full Name",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create Account",
+    "hasAccount": "Already have an account?",
+    "login": "Sign in"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "subscription": "Subscription Status",
+    "profile": "Profile Information",
+    "reports": "Investment Reports",
+    "analytics": "ESG Analytics"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "User Management",
+    "subscriptions": "Subscriptions",
+    "revenue": "Revenue Overview",
+    "reports": "Report Management"
+  },
+  "footer": {
+    "company": "Company",
+    "about": "About Us",
+    "careers": "Careers",
+    "contact": "Contact",
+    "products": "Products",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2025 ESGAM. All rights reserved."
+  }
+}

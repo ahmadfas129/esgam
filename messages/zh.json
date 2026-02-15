@@ -1,0 +1,5 @@
+{
+  "nav": {"home": "首页", "strategies": "投资策略", "research": "ESG研究", "pricing": "价格", "login": "登录"},
+  "hero": {"title": "机构ESG资产管理", "cta": "开始"},
+  "footer": {"copyright": "© 2025 ESGAM. 保留所有权利。"}
+}
